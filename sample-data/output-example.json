@@ -1,0 +1,18 @@
+{
+  "note": "Made-up records returned by the demo lookup service",
+  "ticket": {
+    "ticket_number": "IT-1042",
+    "status": "in_progress",
+    "summary": "VPN drops every 30 minutes on a corporate laptop",
+    "assigned_to": "Network Operations",
+    "last_updated": "2026-05-28",
+    "estimated_resolution": "2026-05-30"
+  },
+  "software": {
+    "software_name": "Tableau Desktop",
+    "approval_required": true,
+    "available_in_company_portal": false,
+    "licence_type": "per-user",
+    "notes": "Requires line-manager approval and a written business case. Raise a software request ticket via the IT helpdesk."
+  }
+}
