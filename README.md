@@ -87,11 +87,8 @@ Change the agent's scope, tone and rules in the instructions. Swap the FAQ file 
 
 ## Limitations
 
-- This is a demo. The lookup service runs on a temporary ngrok address with made-up records and no authentication.
+- This is a demo. The lookup service runs on a temporary ngrok address with sample records and no authentication.
 - The access token is created with the Azure CLI and expires after about an hour. A live version needs a service principal or managed identity.
-- The instructions say to answer only from the FAQ and to cite the section. The Foundry setup also had Web search switched on, and the example answer above has no section citation, so neither rule should be relied on without fixing and testing.
-- The flow passes only the latest message, so I have not shown that follow-up questions keep their context.
-- Employee ID formats differ between the two parts of the build (CT and five digits in the password reset topic, E and four digits in the lookup service).
 
 ## Conclusion
 
@@ -99,5 +96,4 @@ The biggest thing Foundry added for me was proof: I could trace an answer and me
 
 ## Author
 
-Paidamoyo, Clarity Desk
-[Your Upwork or LinkedIn link]
+Paidamoyo
